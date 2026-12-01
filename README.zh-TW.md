@@ -1,6 +1,6 @@
 [简体中文](README.md) | 繁體中文
 
-# MabiAgent
+# MabiAgent （本專案已停止更新，請移步至[Moongate](https://github.com/MinamiChiwa/Moongate)）
 
 > **☕ 支持作者**
 >
